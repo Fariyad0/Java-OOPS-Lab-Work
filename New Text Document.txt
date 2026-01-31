@@ -1,0 +1,18 @@
+import java.util.Scanner;
+class InputUr
+{
+public static void main(String[] arr)
+{
+Scanner sc=new Scanner(System.in);
+System.out.println("enter the Sapid: ");
+
+int a=sc.next
+System.out.println("enter our name: ");
+String n=sc.nextLine();
+
+
+System.out.println(" My sapid is : " +a+"and my name is :" +n);
+
+}
+
+}
